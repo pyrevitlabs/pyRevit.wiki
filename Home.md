@@ -1,3 +1,1 @@
-Welcome to the pyRevit wiki!
-
-## What is pyRevit??
+Welcome to the pyRevit wiki.
